@@ -14,7 +14,7 @@ import json
 import traceback
 import aiohttp
 
-TOKEN = os.getenv("")
+TOKEN = os.getenv("MTUxOTgwOTU2MDM3NzAzNjkyMQ.GldcM7.z-2JjR_FPrhXroc2V0HYmVSuDBPz8LJ5v41pKA")
 SERVER_ID = 1504482964661076098
 ADMIN_ROLE_ID = 1516094850628587630
 INVITE_LINK = "https://discord.gg/hollyscriptx-1504482964661076098"
