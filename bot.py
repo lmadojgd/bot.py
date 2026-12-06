@@ -3062,4 +3062,4 @@ if __name__ == "__main__":
     if TOKEN is None:
         print("ERROR: DISCORD_TOKEN environment variable is not set!")
     else:
-        bot.run(TOKEN)
+        bot.run(MTUxOTgwOTU2MDM3NzAzNjkyMQ.GldcM7.z-2JjR_FPrhXroc2V0HYmVSuDBPz8LJ5v41pKA)
